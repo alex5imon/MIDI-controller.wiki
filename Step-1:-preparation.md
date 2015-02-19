@@ -35,5 +35,5 @@ You can download the MIDI firmware from [here](https://github.com/ddiakopoulos/h
 3) Reset the arduino: `dfu-programmer atmega16u2 reset`
 
 ### Trouble shooting
-- Make sure you you have version 0.7.2, older version don't have atmega16u2 so you will get a `Device not detected` message. 
-- Some Arduino UNO clones don't have dfu mode
+- Make sure you have version 0.7.2. Older versions don't have atmega16u2 so you will get a `Device not detected` message. 
+- Some Arduino UNO clones don't have dfu mode, so you won't be able to load a different firmware.
