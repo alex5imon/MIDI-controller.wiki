@@ -1,6 +1,6 @@
 At this point we should have:  
 1) A sketch loaded which uses the MIDI library  
-2) Arduino UNO board with the MIDI firmware  
+2) Arduino UNO board with the MIDI firmware flashed  
 3) The micro-controller connected to your Mac through USB cable  
 
 So what's next? Now we want a MIDI software to play music with our brand new MIDI controller. Here is how to do it.  
