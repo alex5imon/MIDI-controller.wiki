@@ -1,0 +1,39 @@
+These instructions are for OSX
+
+### Install dfu-programmer
+
+Official repo is: https://github.com/dfu-programmer
+
+1) `git clone https://github.com/dfu-programmer/dfu-programmer.git`
+
+2) `cd dfu-programmer`
+
+3) `./bootstrap.sh` (You need automake for this. You can install through `brew install automake`)
+
+4) `./configure`
+
+5) `make`
+
+6) `make install`
+
+7) To double check everything went fine type `dfu-programmer --help`
+
+### Boot into dfu mode
+
+1) Cables
+
+2) To double check go to the Arduino IDE, your board should not be on the Port list anymore
+
+### Load the new firmware
+
+You can download the MIDI firmware from [here](https://github.com/ddiakopoulos/hiduino/blob/master/compiled_firmwares/arduino_midi.hex). Right click on Raw > Save As
+
+1) Erase the current Arduino firmware: `dfu-programmer atmega16u2 erase`
+
+2) Load the MIDI firmware: `dfu-programmer atmega16u2 flash arduino_midi.hex`
+
+3) Reset the arduino: `dfu-programmer atmega16u2 reset`
+
+### Trouble shooting
+- Make sure you you have version 0.7.2, older version don't have atmega16u2 so you will get a `Device not detected` message. 
+- Some Arduino UNO clones don't have dfu mode
