@@ -1,0 +1,17 @@
+At this point we should have:  
+1) A sketch loaded which uses the MIDI library  
+2) Arduino UNO board with the MIDI firmware  
+3) The micro-controller connected to your Mac through USB cable  
+
+So what's next? Now we want a MIDI software to play music with our brand new MIDI controller. Here is how to do it.  
+
+1) Open the `Audio MIDI Setup`  
+![Audio MIDI Setup](http://i.imgur.com/K9fHJ0J.png)  
+
+2) Go to `Window` > `Show MIDI Studio`  
+3) If everything has gone correctly you should see something like this:  
+![MIDI Controller](http://i.imgur.com/ZRMddPU.png)  
+
+4) Click on the arrow of `arduino_midi` to send a MIDI command  
+![MIDI Controller](http://i.imgur.com/F54LYXH.png)  
+
