@@ -11,3 +11,5 @@ In order for the sketch to work, we some extra functionality: the MIDI library.
 ```c
 // ADD SKETCH SAMPLE HERE
 ```
+
+[NEXT STEP](https://github.com/alex5imon/MIDI-controller/wiki/Step-3:-load-the-MIDI-firmware-through-DFU)
