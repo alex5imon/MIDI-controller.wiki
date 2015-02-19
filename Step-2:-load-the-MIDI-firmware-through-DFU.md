@@ -30,6 +30,7 @@ Official repo is: https://github.com/dfu-programmer
 
 You can download the MIDI firmware from [here](https://github.com/ddiakopoulos/hiduino/blob/master/compiled_firmwares/arduino_midi.hex). Right click on Raw > Save Link As...
 
+Once you are in DFU mode follow these steps to load a new firmware:  
 1) Erase the current Arduino firmware: `dfu-programmer atmega16u2 erase`
 
 2) Load the MIDI firmware: `dfu-programmer atmega16u2 flash arduino_midi.hex`
@@ -38,7 +39,7 @@ You can download the MIDI firmware from [here](https://github.com/ddiakopoulos/h
 
 ### Go back to normal Arduino
 
-Please note that every time you want to load a new sketch you will need to go into "normal" arduino. Then you will need to go back into MIDI mode to use the board as MIDI controller.
+Please note that every time you want to load a new sketch you will need to go into "normal" Arduino. Then you will need to go back into MIDI mode to use the board as MIDI controller.
 
 1) Download the arduino firmware from [here](https://github.com/arduino/Arduino/blob/master/hardware/arduino/avr/firmwares/atmegaxxu2/arduino-usbserial/Arduino-usbserial-atmega16u2-Uno-Rev3.hex). Right click on Raw > Save Link As...
 
