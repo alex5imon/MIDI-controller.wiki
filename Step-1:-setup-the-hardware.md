@@ -1,1 +1,1 @@
-I'm trying to the simplest possible MIDI controller
+I'm trying to implement the simplest possible MIDI controller
