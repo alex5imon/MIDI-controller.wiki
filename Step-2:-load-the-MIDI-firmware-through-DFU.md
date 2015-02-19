@@ -20,7 +20,9 @@ Official repo is: https://github.com/dfu-programmer
 
 ### Boot into dfu mode
 
-1) Cables
+1) Touch with a wire the 2 pins (Reset & GND) shown on the following image:  
+![Arduino UNO](http://i.imgur.com/tsiHbC2.png)
+(You should see the L LED flashing)
 
 2) To double check go to the Arduino IDE, your board should not be on the Port list anymore
 
