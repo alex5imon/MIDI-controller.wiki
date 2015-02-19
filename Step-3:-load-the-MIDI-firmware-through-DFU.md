@@ -40,6 +40,6 @@ You can download the MIDI firmware from [here](https://github.com/ddiakopoulos/h
 
 ### Go back to normal Arduino
 
-1) Download the arduino firmware from [here](https://github.com/arduino/Arduino/blob/master/hardware/arduino/sam/firmwares/atmega16u2/Arduino-DUE-usbserial-prod-firmware-2013-02-05.hex). Right click on Raw > Save Link As...
+1) Download the arduino firmware from [here](https://github.com/arduino/Arduino/blob/master/hardware/arduino/avr/firmwares/atmegaxxu2/arduino-usbserial/Arduino-usbserial-atmega16u2-Uno-Rev3.hex). Right click on Raw > Save Link As...
 
-2) Follow the same instructions before to load the firmware, but using `Arduino-DUE-usbserial-prod-firmware-2013-02-05.hex` instead.
+2) Follow the same instructions before to load the firmware, but using `Arduino-usbserial-atmega16u2-Uno-Rev3.hex` instead.
