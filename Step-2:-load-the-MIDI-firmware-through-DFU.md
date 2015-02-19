@@ -47,4 +47,6 @@ Please note that every time you want to load a new sketch you will need to go in
 
 ### Trouble shooting
 - Make sure you have version 0.7.2. Older versions don't have atmega16u2 so you will get a `Device not detected` message. 
-- Some Arduino UNO clones don't have dfu mode, so you won't be able to load a different firmware.
+- Some Arduino UNO clones don't have dfu mode, so you won't be able to load a different firmware.  
+
+[NEXT STEP](https://github.com/alex5imon/MIDI-controller/wiki/Step-3:-let's-play)
