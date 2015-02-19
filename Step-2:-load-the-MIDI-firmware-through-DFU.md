@@ -36,12 +36,14 @@ You can download the MIDI firmware from [here](https://github.com/ddiakopoulos/h
 
 3) Reset the arduino: `dfu-programmer atmega16u2 reset`
 
-### Trouble shooting
-- Make sure you have version 0.7.2. Older versions don't have atmega16u2 so you will get a `Device not detected` message. 
-- Some Arduino UNO clones don't have dfu mode, so you won't be able to load a different firmware.
-
 ### Go back to normal Arduino
+
+Please note that every time you want to load a new sketch you will need to go into "normal" arduino. Then you will need to go back into MIDI mode to use the board as MIDI controller.
 
 1) Download the arduino firmware from [here](https://github.com/arduino/Arduino/blob/master/hardware/arduino/avr/firmwares/atmegaxxu2/arduino-usbserial/Arduino-usbserial-atmega16u2-Uno-Rev3.hex). Right click on Raw > Save Link As...
 
 2) Follow the same instructions before to load the firmware, but using `Arduino-usbserial-atmega16u2-Uno-Rev3.hex` instead.
+
+### Trouble shooting
+- Make sure you have version 0.7.2. Older versions don't have atmega16u2 so you will get a `Device not detected` message. 
+- Some Arduino UNO clones don't have dfu mode, so you won't be able to load a different firmware.
