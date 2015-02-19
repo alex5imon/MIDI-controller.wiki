@@ -26,7 +26,7 @@ Official repo is: https://github.com/dfu-programmer
 
 ### Load the new firmware
 
-You can download the MIDI firmware from [here](https://github.com/ddiakopoulos/hiduino/blob/master/compiled_firmwares/arduino_midi.hex). Right click on Raw > Save As
+You can download the MIDI firmware from [here](https://github.com/ddiakopoulos/hiduino/blob/master/compiled_firmwares/arduino_midi.hex). Right click on Raw > Save Link As...
 
 1) Erase the current Arduino firmware: `dfu-programmer atmega16u2 erase`
 
@@ -40,6 +40,6 @@ You can download the MIDI firmware from [here](https://github.com/ddiakopoulos/h
 
 ### Go back to normal Arduino
 
-1) Download the arduino firmware from [here](https://github.com/arduino/Arduino/blob/master/hardware/arduino/sam/firmwares/atmega16u2/Arduino-DUE-usbserial-prod-firmware-2013-02-05.hex). Right click on Raw > Save As
+1) Download the arduino firmware from [here](https://github.com/arduino/Arduino/blob/master/hardware/arduino/sam/firmwares/atmega16u2/Arduino-DUE-usbserial-prod-firmware-2013-02-05.hex). Right click on Raw > Save Link As...
 
 2) Follow the same instructions before to load the firmware, but using `Arduino-DUE-usbserial-prod-firmware-2013-02-05.hex` instead.
