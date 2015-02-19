@@ -37,3 +37,9 @@ You can download the MIDI firmware from [here](https://github.com/ddiakopoulos/h
 ### Trouble shooting
 - Make sure you have version 0.7.2. Older versions don't have atmega16u2 so you will get a `Device not detected` message. 
 - Some Arduino UNO clones don't have dfu mode, so you won't be able to load a different firmware.
+
+### Go back to normal Arduino
+
+1) Download the arduino firmware from [here](https://github.com/arduino/Arduino/blob/master/hardware/arduino/sam/firmwares/atmega16u2/Arduino-DUE-usbserial-prod-firmware-2013-02-05.hex). Right click on Raw > Save As
+
+2) Follow the same instructions before to load the firmware, but using `Arduino-DUE-usbserial-prod-firmware-2013-02-05.hex` instead.
