@@ -19,3 +19,4 @@ Here are the steps to do this:
 4) You can also click on the arrow of `arduino_midi` to send a MIDI command to the micro-controller    
 ![MIDI Controller](http://i.imgur.com/F54LYXH.png)  
 
+[NEXT STEP](https://github.com/alex5imon/MIDI-controller/wiki/Step-4:-more-options)
