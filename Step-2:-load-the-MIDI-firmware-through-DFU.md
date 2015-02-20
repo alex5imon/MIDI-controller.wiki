@@ -37,6 +37,8 @@ Once you are in DFU mode follow these steps to load a new firmware:
 
 3) Reset the arduino: `dfu-programmer atmega16u2 reset`
 
+Unplug your Arduino and plug it back again.
+
 ### Go back to normal Arduino
 
 Please note that every time you want to load a new sketch you will need to go into "normal" Arduino. Then you will need to go back into MIDI mode to use the board as MIDI controller.
