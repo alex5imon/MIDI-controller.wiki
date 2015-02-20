@@ -14,7 +14,8 @@ Here are the steps to do this:
 2) Go to `Window` > `Show MIDI Studio`  
 3) If everything has gone correctly you should see something like this:  
 ![MIDI Controller](http://i.imgur.com/ZRMddPU.png)  
+**IMPORTANT**: Make sure the `Test Setup` button is highlighted  
 
-4) Click on the arrow of `arduino_midi` to send a MIDI command  
+4) You can also click on the arrow of `arduino_midi` to send a MIDI command to the micro-controller    
 ![MIDI Controller](http://i.imgur.com/F54LYXH.png)  
 
