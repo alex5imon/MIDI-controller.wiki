@@ -28,7 +28,8 @@ Official repo is: https://github.com/dfu-programmer
 
 ### Load the new firmware
 
-You can download the MIDI firmware from [here](https://github.com/ddiakopoulos/hiduino/blob/master/compiled_firmwares/arduino_midi.hex). Right click on Raw > Save Link As...
+You can download the MIDI firmware from [here](https://github.com/ddiakopoulos/hiduino/blob/master/compiled_firmwares/arduino_midi.hex). Right click on Raw > Save Link As...  
+The firmware has been created by [Dimitri Diakopoulos](http://www.dimitridiakopoulos.com/hiduino).
 
 Once you are in DFU mode follow these steps to load a new firmware:  
 1) Erase the current Arduino firmware: `dfu-programmer atmega16u2 erase`
