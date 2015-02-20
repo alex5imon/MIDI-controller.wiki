@@ -22,7 +22,7 @@ void setup() {
 
 void sendNote(byte note, byte velo, byte channel) {
   MIDI.sendNoteOn(note, velo, channel);  // Send a Note
-  delay(1000);		                 // Wait
+  delay(1000);                           // Wait
   MIDI.sendNoteOff(note, 0, channel);    // Stop the note
 }
 
