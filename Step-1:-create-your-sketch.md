@@ -12,7 +12,24 @@ When you boot Arduino IDE the next time you should see the following:
 ### Sketch
 
 ```c
-// ADD SKETCH SAMPLE HERE
+#include <MIDI.h>
+MIDI_CREATE_DEFAULT_INSTANCE();
+
+#define CHANNEL 1
+
+void setup() {
+}
+
+void sendNote(byte note, byte velo, byte channel) {
+  MIDI.sendNoteOn(note, velo, channel);  // Send a Note
+  delay(1000);		                 // Wait
+  MIDI.sendNoteOff(note, 0, channel);    // Stop the note
+}
+
+void loop() {
+  sendNote(24, 127, CHANNEL);
+  delay(2000);
+}
 ```
 
 [NEXT STEP](https://github.com/alex5imon/MIDI-controller/wiki/Step-2:-load-the-MIDI-firmware-through-DFU)
