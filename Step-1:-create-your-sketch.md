@@ -18,6 +18,8 @@ MIDI_CREATE_DEFAULT_INSTANCE();
 #define CHANNEL 1
 
 void setup() {
+  // Initiate MIDI communications, listen to all channels
+  MIDI.begin(MIDI_CHANNEL_OMNI);
 }
 
 void sendNote(byte note, byte velo, byte channel) {
